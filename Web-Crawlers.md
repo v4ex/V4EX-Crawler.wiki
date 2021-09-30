@@ -4,6 +4,10 @@
 * DuckDuckBot
 * Baiduspider
 * YandexBot
+* Sogou web spider
+* Exabot
+* facebot
+* ia_archiver
 
 # Google
 * https://developers.google.com/search/docs/advanced/crawling/overview-google-crawlers
